@@ -83,5 +83,8 @@ python -m streamlit run app.py
 ## Medical limitation
 This project is not a medical diagnosis system. It is an educational and research tool designed to explore EEG signal changes in a transparent and explainable way. The results should never be used as clinical advice.
 
+## Live link: 
+https://neurosignal-cl4xn8cajv5ssmmn4zvx9e.streamlit.app/
+
 ## License
 Educational use only.
